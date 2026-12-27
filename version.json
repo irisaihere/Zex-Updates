@@ -1,7 +1,8 @@
+
 {
-  "versionCode": 4,
-  "versionName": "2.2",
+  "versionCode": 6,
+  "versionName": "3.0",
   "apkUrl": "https://github.com/irisaihere/Zex-Updates/releases/latest/download/app-release.apk",
-  "sha256": "4bf72463372fe1775223e092278486895f9c435ee3521fd9384d17bbe15aa34b",
-  "releaseNotes": "Voice provider settings"
+  "sha256": "3162fd8c88d34969f1d0f8121a9277f64c4ceacae7a5fe433321bd476312e83b",
+  "releaseNotes": "Message reply aur bug fixes"
 }
